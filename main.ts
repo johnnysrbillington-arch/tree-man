@@ -21,6 +21,7 @@ controller.player2.onButtonEvent(ControllerButton.B, ControllerButtonEvent.Press
     controller.moveSprite(gay_2)
 })
 controller.A.onEvent(ControllerButtonEvent.Pressed, function () {
+    let myTextSprite: Sprite = null
     fancyText.setFrame(myTextSprite, assets.image`FIN`)
 })
 controller.left.onEvent(ControllerButtonEvent.Pressed, function () {
@@ -32,8 +33,15 @@ controller.right.onEvent(ControllerButtonEvent.Pressed, function () {
 controller.down.onEvent(ControllerButtonEvent.Pressed, function () {
     controller.moveSprite(cool_gay, 100, 100)
 })
-let zobe: Sprite = null
-let myTextSprite: fancyText.TextSprite = null
+controller.menu.onEvent(ControllerButtonEvent.Pressed, function () {
+    myMenu = miniMenu.createMenu(
+    miniMenu.createMenuItem("II", assets.image`gay 2`),
+    miniMenu.createMenuItem("IV"),
+    miniMenu.createMenuItem("V"),
+    miniMenu.createMenuItem("vv")
+    )
+})
+let myMenu: Sprite = null
 let gay_2: Sprite = null
 let cool_gay: Sprite = null
 light.setAll("test".length)
@@ -47,7 +55,7 @@ forever(function () {
     light.setAll("RAINBOW".length)
 })
 forever(function () {
-    zobe = sprites.create(assets.image`zobey`, SpriteKind.Enemy)
+	
 })
 forever(function () {
 	
@@ -65,5 +73,5 @@ forever(function () {
     cool_gay = sprites.create(assets.image`tree man cool gay`, SpriteKind.Player)
 })
 forever(function () {
-    myTextSprite = fancyText.create("RAD DWARF", 0)
+	
 })
