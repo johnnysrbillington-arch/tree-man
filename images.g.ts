@@ -84,24 +84,6 @@ namespace myImages {
 . . . . . f f f f f f . . . . . 
 . . . . . f f . . f f . . . . . 
 `;
-            case "image6":
-            case "FIN":return img`
-. . 1 1 . . . . . . . . 1 1 . 
-. . 1 1 . . . . . . . . 1 1 . 
-. . 1 1 1 1 1 1 1 1 1 1 1 1 . 
-. . 1 d d d d d d d d d d 1 . 
-. . 1 d f d d d d d d f d 1 . 
-. . 1 d d d d d d d d d d 1 . 
-. . 1 d f d d d d d d f d 1 . 
-. . 1 d d f f f f f f d d 1 . 
-. . 1 d d d d d d d d d d 1 . 
-. . 1 1 1 1 1 1 1 1 1 1 1 1 . 
-9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 
-9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 
-d d 9 9 9 9 9 9 9 9 9 9 9 9 d 
-d d 9 9 9 9 9 9 9 9 9 9 9 9 d 
-. . 9 9 9 9 9 9 9 9 9 9 9 9 . 
-`;
             case "image5":
             case "gay 2":return img`
 ........................
@@ -311,6 +293,24 @@ d d 9 9 9 9 9 9 9 9 9 9 9 9 d
 ...............feefce...............
 ...............fceeec...............
 ...............ffceec...............
+`;
+            case "image6":
+            case "FIN":return img`
+. . 1 1 . . . . . . . . 1 1 . 
+. . 1 1 . . . . . . . . 1 1 . 
+. . 1 1 1 1 1 1 1 1 1 1 1 1 . 
+. . 1 d d d d d d d d d d 1 . 
+. . 1 d f d d d d d d f d 1 . 
+. . 1 d d d d d d d d d d 1 . 
+. . 1 d f d d d d d d f d 1 . 
+. . 1 d d f f f f f f d d 1 . 
+. . 1 d d d d d d d d d d 1 . 
+. . 1 1 1 1 1 1 1 1 1 1 1 1 . 
+9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 
+9 9 9 9 9 9 9 9 9 9 9 9 9 9 9 
+d d 9 9 9 9 9 9 9 9 9 9 9 9 d 
+d d 9 9 9 9 9 9 9 9 9 9 9 9 d 
+. . 9 9 9 9 9 9 9 9 9 9 9 9 . 
 `;
         }
         return null;
