@@ -1,4 +1,4 @@
-// meta={"simUrl":"https://trg-arcade.userpxt.io/v4.1.32/---simulator","cdnUrl":"https://cdn.makecode.com","version":"0.2.0","target":"arcade","targetVersion":"4.1.32","repo":"johnnysrbillington-arch/tree-man"}
+// meta={"simUrl":"https://trg-arcade.userpxt.io/v4.1.32/---simulator","cdnUrl":"https://cdn.makecode.com","version":"1.0.0","target":"arcade","targetVersion":"4.1.32","repo":"johnnysrbillington-arch/tree-man"}
 // total=3153102 new=2.54% cached=77.74% other=19.72%
 (function (ectx) {
 'use strict';
@@ -792,7 +792,7 @@ const pxsim_pxtrt = pxsim.pxtrt;
 const pxsim_numops = pxsim.numops;
 
 
-function _main___P35068(s) {
+function _main___P35113(s) {
 let r0 = s.r0, step = s.pc;
 s.pc = -1;
 
@@ -1502,13 +1502,13 @@ switch (step) {
     return leave(s, r0)
   default: oops()
 } } }
-_main___P35068.info = {"start":0,"length":0,"line":0,"column":0,"endLine":0,"endColumn":0,"fileName":"pxt_modules/arcade-fancy-text/main.ts","functionName":"<main>","argumentNames":[]}
-_main___P35068.continuations = [ 51,52,53,54 ]
+_main___P35113.info = {"start":0,"length":0,"line":0,"column":0,"endLine":0,"endColumn":0,"fileName":"pxt_modules/arcade-fancy-text/main.ts","functionName":"<main>","argumentNames":[]}
+_main___P35113.continuations = [ 51,52,53,54 ]
 
-function _main___P35068_mk(s) {
+function _main___P35113_mk(s) {
     checkStack(s.depth);
     return {
-        parent: s, fn: _main___P35068, depth: s.depth + 1,
+        parent: s, fn: _main___P35113, depth: s.depth + 1,
         pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
   tmp_0: undefined,
   tmp_1: undefined,
@@ -90172,5 +90172,5 @@ const music_sequencer__SimulatorSequencer__C1896_VT = mkVTable({
 
 const breakpoints = setupDebugger(1, ["transparency16___5836","Text___5825","Ball___5826","Booth___5827","Mouse___5828","Crosshair___5829","Moon___5830","cool___5832","cool_gay___5834","gay_2___5833"])
 
-return _main___P35068
+return _main___P35113
 })
